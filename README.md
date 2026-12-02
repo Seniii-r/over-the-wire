@@ -2,7 +2,6 @@
 
 My notes and walkthroughs for the [OverTheWire](https://overthewire.org/wargames/) wargames, starting with **Bandit**.
 
-> ⚠️ **No passwords here.** These notes explain *how* to solve each level, not the flags themselves. Passwords rotate, and posting them goes against the spirit of the game.
 
 ## Bandit Progress
 
