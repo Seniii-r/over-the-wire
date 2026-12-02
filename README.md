@@ -7,14 +7,14 @@ My notes and walkthroughs for the [OverTheWire](https://overthewire.org/wargames
 
 | Level | Topic | Status |
 |-------|-------|--------|
-| [0 → 1](bandit/level-00.md) | | ⬜ |
-| [1 → 2](bandit/level-01.md) | | ⬜ |
-| [2 → 3](bandit/level-02.md) | | ⬜ |
-| [3 → 4](bandit/level-03.md) | | ⬜ |
-| [4 → 5](bandit/level-04.md) | | ⬜ |
-| [5 → 6](bandit/level-05.md) | | ⬜ |
-| [6 → 7](bandit/level-06.md) | | ⬜ |
-| [7 → 8](bandit/level-07.md) | | ⬜ |
+| [0 → 1](bandit/level-00.md) | SSH login, reading a file | ✅ |
+| [1 → 2](bandit/level-01.md) | Files named `-` | ✅ |
+| [2 → 3](bandit/level-02.md) | Spaces (and dashes) in filenames | ✅ |
+| [3 → 4](bandit/level-03.md) | Hidden files | ✅ |
+| [4 → 5](bandit/level-04.md) | Finding the human-readable file | ✅ |
+| [5 → 6](bandit/level-05.md) | `find` with multiple filters | ✅ |
+| [6 → 7](bandit/level-06.md) | `find` across the whole server | ✅ |
+| [7 → 8](bandit/level-07.md) | `grep` for a word in a big file | ✅ |
 | [8 → 9](bandit/level-08.md) | | ⬜ |
 | [9 → 10](bandit/level-09.md) | | ⬜ |
 | [10 → 11](bandit/level-10.md) | | ⬜ |
