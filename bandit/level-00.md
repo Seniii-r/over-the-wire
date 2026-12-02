@@ -1,6 +1,6 @@
 # Bandit Level 0 → Level 1
 
-**Status:** ⬜ Not started  <!-- ⬜ Not started | 🟨 In progress | ✅ Done -->
+**Status:** ✅ Done -->
 **Date completed:**
 **Level page:** https://overthewire.org/wargames/bandit/bandit1.html
 
@@ -15,12 +15,12 @@ ssh bandit0@bandit.labs.overthewire.org -p 2220
 ## Commands / Tools Used
 | Command | What it does |
 |---------|--------------|
-|         |              |
+| ssh -p 2220 bandit0@bandit.labs.overthewire.org | allows you to ssh into the server as user bandit0 |
 
 ## Walkthrough
-1.
-2.
-3.
+1. ssh -p 2220 bandit0@bandit.labs.overthewire.org
+2. ls - list the files in the current folder
+3. cat filename - to print out the characters in the file 
 
 ```bash
 # commands you ran
