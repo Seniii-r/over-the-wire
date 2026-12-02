@@ -1,0 +1,4 @@
+*.key
+*.pass
+passwords*
+.DS_Store
