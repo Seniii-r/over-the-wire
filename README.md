@@ -15,14 +15,14 @@ My notes and walkthroughs for the [OverTheWire](https://overthewire.org/wargames
 | [5 → 6](bandit/level-05.md) | `find` with multiple filters | ✅ |
 | [6 → 7](bandit/level-06.md) | `find` across the whole server | ✅ |
 | [7 → 8](bandit/level-07.md) | `grep` for a word in a big file | ✅ |
-| [8 → 9](bandit/level-08.md) | | ⬜ |
-| [9 → 10](bandit/level-09.md) | | ⬜ |
-| [10 → 11](bandit/level-10.md) | | ⬜ |
-| [11 → 12](bandit/level-11.md) | | ⬜ |
-| [12 → 13](bandit/level-12.md) | | ⬜ |
-| [13 → 14](bandit/level-13.md) | | ⬜ |
-| [14 → 15](bandit/level-14.md) | | ⬜ |
-| [15 → 16](bandit/level-15.md) | | ⬜ |
+| [8 → 9](bandit/level-08.md) | `sort` + `uniq` for a unique line | ✅ |
+| [9 → 10](bandit/level-09.md) | `strings` on a binary file | ✅ |
+| [10 → 11](bandit/level-10.md) | Base64 decoding | ✅ |
+| [11 → 12](bandit/level-11.md) | ROT13 with `tr` | ✅ |
+| [12 → 13](bandit/level-12.md) | Hexdump + repeated decompression | ✅ |
+| [13 → 14](bandit/level-13.md) | SSH private key login | ✅ |
+| [14 → 15](bandit/level-14.md) | Sending data to a port with `nc` | ✅ |
+| [15 → 16](bandit/level-15.md) | Talking to an SSL/TLS port with `openssl s_client` | ✅ |
 | [16 → 17](bandit/level-16.md) | | ⬜ |
 | [17 → 18](bandit/level-17.md) | | ⬜ |
 | [18 → 19](bandit/level-18.md) | | ⬜ |
