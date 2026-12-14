@@ -1,6 +1,6 @@
 # Over The Wire
 
-My notes and walkthroughs for the [OverTheWire](https://overthewire.org/wargames/) wargames, starting with **Bandit**.
+My notes and walkthroughs for the [OverTheWire](https://overthewire.org/wargames/) wargames, starting with **Bandit**. Each level has the commands I used, what I learned and what tripped me up. Levels 0 to 16 are done and cover SSH keys, finding files, text processing, encodings, nc, openssl s_client and nmap.
 
 
 ## Bandit Progress
