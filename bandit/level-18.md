@@ -1,6 +1,8 @@
 # Bandit Level 18 → Level 19
 
-**Status:** ⬜ Not started  <!-- ⬜ Not started | 🟨 In progress | ✅ Done -->
+**Status:** 🟨 In progress
+
+💻 **Terminal session so far:** [level-18/terminal-log.txt](level-18/terminal-log.txt)
 **Date completed:**
 **Level page:** https://overthewire.org/wargames/bandit/bandit19.html
 

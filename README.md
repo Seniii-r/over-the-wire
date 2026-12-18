@@ -25,7 +25,7 @@ My notes and walkthroughs for the [OverTheWire](https://overthewire.org/wargames
 | [15 → 16](bandit/level-15.md) | Talking to an SSL/TLS port with `openssl s_client` | ✅ |
 | [16 → 17](bandit/level-16.md) | Port scanning with `nmap` + finding the TLS service | ✅ |
 | [17 → 18](bandit/level-17.md) | Finding the changed line with `diff` | ✅ |
-| [18 → 19](bandit/level-18.md) | | ⬜ |
+| [18 → 19](bandit/level-18.md) | | 🟨 |
 | [19 → 20](bandit/level-19.md) | | ⬜ |
 | [20 → 21](bandit/level-20.md) | | ⬜ |
 | [21 → 22](bandit/level-21.md) | | ⬜ |
