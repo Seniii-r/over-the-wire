@@ -1,7 +1,7 @@
 # Bandit Level 17 → Level 18
 
 **Status:** ✅ Done
-**Date completed:** 2026-12-06
+**Date completed:** 2026-12-17
 **Level page:** https://overthewire.org/wargames/bandit/bandit18.html
 
 📝 **My raw notes:** [level-17/my-notes.txt](level-17/my-notes.txt)
