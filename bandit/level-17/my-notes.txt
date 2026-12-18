@@ -1,0 +1,2 @@
+personal notes
+feels like this has something to do with the command diff, checking man diff
