@@ -1,0 +1,1 @@
+just realized i dont have to edit the bashrc file to let me in but i can just cat the readme file , level 18 done
