@@ -1,0 +1,6 @@
+personal notes
+
+https://en.wikipedia.org/wiki/Setuid
+
+reading the given resource on the level
+- the resource just contained what the setuid and setguid commands were and how its not allowed for normal users to use them only super users as this can be used to alter permissions temporarily to run files

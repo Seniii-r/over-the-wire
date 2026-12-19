@@ -1,0 +1,295 @@
+PS C:\Users\Seni\Documents\overthewire> type .\lvl19pass.txt
+[REDACTED]
+PS C:\Users\Seni\Documents\overthewire> ssh -p 2220 bandit19@bandit.labs.overthewire.org
+                         _                     _ _ _
+                        | |__   __ _ _ __   __| (_) |_
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+
+
+                      This is an OverTheWire game server.
+            More information on http://www.overthewire.org/wargames
+
+backend: gibson-1
+bandit19@bandit.labs.overthewire.org's password:
+
+      ,----..            ,----,          .---.
+     /   /   \         ,/   .`|         /. ./|
+    /   .     :      ,`   .'  :     .--'.  ' ;
+   .   /   ;.  \   ;    ;     /    /__./ \ : |
+  .   ;   /  ` ; .'___,/    ,' .--'.  '   \' .
+  ;   |  ; \ ; | |    :     | /___/ \ |    ' '
+  |   :  | ; | ' ;    |.';  ; ;   \  \;      :
+  .   |  ' ' ' : `----'  |  |  \   ;  `      |
+  '   ;  \; /  |     '   :  ;   .   \    .\  ;
+   \   \  ',  /      |   |  '    \   \   ' \ |
+    ;   :    /       '   :  |     :   '  |--"
+     \   \ .'        ;   |.'       \   \ ;
+  www. `---` ver     '---' he       '---" ire.org
+
+
+Welcome to OverTheWire!
+
+If you find any problems, please report them to the #wargames channel on
+discord or IRC.
+
+--[ Playing the games ]--
+
+  This machine might hold several wargames.
+  If you are playing "somegame", then:
+
+    * USERNAMES are somegame0, somegame1, ...
+    * Most LEVELS are stored in /somegame/.
+    * PASSWORDS for each level are stored in /etc/somegame_pass/.
+
+  Write-access to homedirectories is disabled. It is advised to create a
+  working directory with a hard-to-guess name in /tmp/.  You can use the
+  command "mktemp -d" in order to generate a random and hard to guess
+  directory in /tmp/.  Read-access to both /tmp/ is disabled and to /proc
+  restricted so that users cannot snoop on eachother. Files and directories
+  with easily guessable or short names will be periodically deleted! The /tmp
+  directory is regularly wiped.
+  Please play nice:
+
+    * don't leave orphan processes running
+    * don't leave exploit-files laying around
+    * don't annoy other players
+    * don't post passwords or spoilers
+    * again, DONT POST SPOILERS!
+      This includes writeups of your solution on your blog or website!
+
+--[ Tips ]--
+
+  This machine has a 64bit processor and many security-features enabled
+  by default, although ASLR has been switched off.  The following
+  compiler flags might be interesting:
+
+    -m32                    compile for 32bit
+    -fno-stack-protector    disable ProPolice
+    -Wl,-z,norelro          disable relro
+
+  In addition, the execstack tool can be used to flag the stack as
+  executable on ELF binaries.
+
+  Finally, network-access is limited for most levels by a local
+  firewall.
+
+--[ Tools ]--
+
+ For your convenience we have installed a few useful tools which you can find
+ in the following locations:
+
+    * gef (https://github.com/hugsy/gef) in /opt/gef/
+    * pwndbg (https://github.com/pwndbg/pwndbg) in /opt/pwndbg/
+    * gdbinit (https://github.com/gdbinit/Gdbinit) in /opt/gdbinit/
+    * pwntools (https://github.com/Gallopsled/pwntools)
+    * radare2 (http://www.radare.org/)
+
+--[ More information ]--
+
+  For more information regarding individual wargames, visit
+  http://www.overthewire.org/wargames/
+
+  For support, questions or comments, contact us on discord or IRC.
+
+  Enjoy your stay!
+
+bandit19@bandit:~$ ls
+bandit20-do
+bandit19@bandit:~$ ca t
+ca: command not found
+bandit19@bandit:~$ cat bandit20-do
+ELFp4�54
+         (444���DD�� H�����$$(!((  P�tdP PP,,Q�tdR�td/GNU&?qFZu���h�@���*��x�/lib/ld-linux.so.2  �K��-S '_IO_stdin_usedexit__libc_start_ma>�����vprintflibc.so.6GLIBC_2.0GLIBC_2.34__gmon_start__4ii
+    S�����/��������t�Ѓ[��5��%��%h������%������h������%
+                                                      h����1�^����PTR���t/jjQV������P�����$���f�f�f�f�f�f�f��f�f�f�f�f�f�f���$�f�f�f�f�f�f��=t$���t���h�Ѓ��Ð.��&Í�&.��&�-���������t ���tU���Ph�҃��Ít&Í�&���=u���h�����Í�&Í�&��늍L$����q�U��Q���ȃ8 �@��P��������
+                                                                                                                    j�����P�=��phA��������M�ɍa��S��������.�[�Run a command as another user.
+  Example: %s whoami
+env/usr/bin/env(����� ���D`���p6����zR|
+                                     ����2zR|
+                                            ���� 0D���F
+                                                       J
+                                                        tx?␦;*2$"(T����aD
+                                                                         IuAu|N
+                                                                               A�C
+                                                                                  GNU�P4
+␦���o|�                                                                                 �
+      �
+b
+ ���o���o���6FVfGCC: (Ubuntu 15.2.0-16ubuntu1) 15.2.0���
+                                                       ( ��)А
+                                                            +�
+                                                             >P�
+                                                               T`���
+                                                                   �������$���P��␦��
+N[ jy������                                                                        P 0AH�
+          Tp2
+             ���a
+                 ���
+crt1.o__wrap_main__abi_tagcrtstuff.cderegister_tm_clones__do_global_dtors_auxcompleted.0__do_global_dtors_aux_fini_array_entryframe_dummy__frame_dummy_init_array_entrybandit20.c__FRAME_END___DYNAMIC__GNU_EH_FRAME_HDR_GLOBAL_OFFSET_TABLE___libc_start_main@GLIBC_2.34__x86.get_pc_thunk.bxprintf@GLIBC_2.0_edata_fini__data_start__gmon_start__exit@GLIBC_2.0__dso_handle_IO_stdin_usedexecv@GLIBC_2.0_end_dl_relocate_static_pie_fp_hw__bss_start__TMC_END___init.symtab.strtab.shstrtab.note.gnu.build-id.interp.gnu.hash.dynsym.dynstr.gnu.version.gnu.version_r.rel.dyn.rel.plt.init.text.fini.rodata.eh_frame_hdr.eh_frame.note.ABI-tag.init_array.fini_array.dynamic.got.got.plt.data.bss.comment�$.�6���o� @
+
+     �
+     pH||bP���o�]���o�0l      u B$$~ y  P�ppw��� N�PP ,�|| ��((! �/�/��/��/�0�00&@0p    2��4bandit19@bandit:~$
+bandit19@bandit:~$
+bandit19@bandit:~$ man setuid
+bandit19@bandit:~$ getuid()
+>
+> ^C
+bandit19@bandit:~$ setuid()
+bandit20-do   .bash_logout  .bashrc       .profile
+bandit19@bandit:~$ setuid()
+bandit20-do   .bash_logout  .bashrc       .profile
+bandit19@bandit:~$ ls
+bandit20-do
+bandit19@bandit:~$ setuid bandit20-do
+Command 'setuid' not found, but can be installed with:
+apt install super
+Please ask your administrator.
+bandit19@bandit:~$ cat /etc/bandit_pass/bandit
+bandit0   bandit11  bandit14  bandit17  bandit2   bandit22  bandit25  bandit28  bandit30  bandit33  bandit6   bandit9
+bandit1   bandit12  bandit15  bandit18  bandit20  bandit23  bandit26  bandit29  bandit31  bandit4   bandit7
+bandit10  bandit13  bandit16  bandit19  bandit21  bandit24  bandit27  bandit3   bandit32  bandit5   bandit8
+bandit19@bandit:~$ cat /etc/bandit_pass/bandit
+bandit0   bandit11  bandit14  bandit17  bandit2   bandit22  bandit25  bandit28  bandit30  bandit33  bandit6   bandit9
+bandit1   bandit12  bandit15  bandit18  bandit20  bandit23  bandit26  bandit29  bandit31  bandit4   bandit7
+bandit10  bandit13  bandit16  bandit19  bandit21  bandit24  bandit27  bandit3   bandit32  bandit5   bandit8
+bandit19@bandit:~$ cat /etc/bandit_pass/bandit20
+cat: /etc/bandit_pass/bandit20: Permission denied
+bandit19@bandit:~$ cat /etc/bandit_pass/bandit19
+[REDACTED]
+bandit19@bandit:~$
+bandit19@bandit:~$
+bandit19@bandit:~$ b
+b2sum               bg                  biotop-bpfcc        bpftool             btrfs-select-super  bzdiff
+badblocks           bind                bitesize-bpfcc      bpftrace            btrfsslower-bpfcc   bzegrep
+base32              bindsnoop-bpfcc     bitesize.bt         bpftrace-aotrt      btrfstune           bzexe
+base64              biolatency-bpfcc    bits                break               bts                 bzfgrep
+basename            biolatency.bt       blkdeactivate       bridge              build-rdeps         bzgrep
+basenc              biolatency-kp.bt    blkdiscard          btrfs               builtin             bzip2
+bash                biolatpcts-bpfcc    blkid               btrfsck             bunzip2             bzip2recover
+bashbug             biopattern-bpfcc    blkpr               btrfs-convert       busctl              bzless
+bashreadline-bpfcc  biosdecode          blkzone             btrfsdist-bpfcc     busybox             bzmore
+bashreadline.bt     biosnoop-bpfcc      blockdev            btrfs-find-root     bwrap
+bc                  biosnoop.bt         boltctl             btrfs-image         bzcat
+bcache-super-show   biostacks.bt        bpflist-bpfcc       btrfs-map-logical   bzcmp
+bandit19@bandit:~$ ls
+bandit20-do
+bandit19@bandit:~$ ./bandit20-do
+Run a command as another user.
+  Example: ./bandit20-do whoami
+bandit19@bandit:~$ ./bandit20-do whoami
+bandit20
+bandit19@bandit:~$ whoami
+bandit19
+bandit19@bandit:~$ ./bandit20-do cat /etc/bandit_pass/bandit20
+[REDACTED]
+bandit19@bandit:~$
+bandit19@bandit:~$
+bandit19@bandit:~$ exit
+logout
+Connection to bandit.labs.overthewire.org closed.
+PS C:\Users\Seni\Documents\overthewire> echo [REDACTED] .\lvl20pass.txt
+[REDACTED]
+.\lvl20pass.txt
+PS C:\Users\Seni\Documents\overthewire> echo [REDACTED] > .\lvl20pass.txt
+PS C:\Users\Seni\Documents\overthewire>
+PS C:\Users\Seni\Documents\overthewire> ssh -p 2220 bandit20@bandit.labs.overthewire.org
+                         _                     _ _ _
+                        | |__   __ _ _ __   __| (_) |_
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+
+
+                      This is an OverTheWire game server.
+            More information on http://www.overthewire.org/wargames
+
+backend: gibson-1
+bandit20@bandit.labs.overthewire.org's password:
+
+      ,----..            ,----,          .---.
+     /   /   \         ,/   .`|         /. ./|
+    /   .     :      ,`   .'  :     .--'.  ' ;
+   .   /   ;.  \   ;    ;     /    /__./ \ : |
+  .   ;   /  ` ; .'___,/    ,' .--'.  '   \' .
+  ;   |  ; \ ; | |    :     | /___/ \ |    ' '
+  |   :  | ; | ' ;    |.';  ; ;   \  \;      :
+  .   |  ' ' ' : `----'  |  |  \   ;  `      |
+  '   ;  \; /  |     '   :  ;   .   \    .\  ;
+   \   \  ',  /      |   |  '    \   \   ' \ |
+    ;   :    /       '   :  |     :   '  |--"
+     \   \ .'        ;   |.'       \   \ ;
+  www. `---` ver     '---' he       '---" ire.org
+
+
+Welcome to OverTheWire!
+
+If you find any problems, please report them to the #wargames channel on
+discord or IRC.
+
+--[ Playing the games ]--
+
+  This machine might hold several wargames.
+  If you are playing "somegame", then:
+
+    * USERNAMES are somegame0, somegame1, ...
+    * Most LEVELS are stored in /somegame/.
+    * PASSWORDS for each level are stored in /etc/somegame_pass/.
+
+  Write-access to homedirectories is disabled. It is advised to create a
+  working directory with a hard-to-guess name in /tmp/.  You can use the
+  command "mktemp -d" in order to generate a random and hard to guess
+  directory in /tmp/.  Read-access to both /tmp/ is disabled and to /proc
+  restricted so that users cannot snoop on eachother. Files and directories
+  with easily guessable or short names will be periodically deleted! The /tmp
+  directory is regularly wiped.
+  Please play nice:
+
+    * don't leave orphan processes running
+    * don't leave exploit-files laying around
+    * don't annoy other players
+    * don't post passwords or spoilers
+    * again, DONT POST SPOILERS!
+      This includes writeups of your solution on your blog or website!
+
+--[ Tips ]--
+
+  This machine has a 64bit processor and many security-features enabled
+  by default, although ASLR has been switched off.  The following
+  compiler flags might be interesting:
+
+    -m32                    compile for 32bit
+    -fno-stack-protector    disable ProPolice
+    -Wl,-z,norelro          disable relro
+
+  In addition, the execstack tool can be used to flag the stack as
+  executable on ELF binaries.
+
+  Finally, network-access is limited for most levels by a local
+  firewall.
+
+--[ Tools ]--
+
+ For your convenience we have installed a few useful tools which you can find
+ in the following locations:
+
+    * gef (https://github.com/hugsy/gef) in /opt/gef/
+    * pwndbg (https://github.com/pwndbg/pwndbg) in /opt/pwndbg/
+    * gdbinit (https://github.com/gdbinit/Gdbinit) in /opt/gdbinit/
+    * pwntools (https://github.com/Gallopsled/pwntools)
+    * radare2 (http://www.radare.org/)
+
+--[ More information ]--
+
+  For more information regarding individual wargames, visit
+  http://www.overthewire.org/wargames/
+
+  For support, questions or comments, contact us on discord or IRC.
+
+  Enjoy your stay!
+
+bandit20@bandit:~$ exit
+logout
+Connection to bandit.labs.overthewire.org closed.
+PS C:\Users\Seni\Documents\overthewire>

@@ -26,7 +26,7 @@ My notes and walkthroughs for the [OverTheWire](https://overthewire.org/wargames
 | [16 → 17](bandit/level-16.md) | Port scanning with `nmap` + finding the TLS service | ✅ |
 | [17 → 18](bandit/level-17.md) | Finding the changed line with `diff` | ✅ |
 | [18 → 19](bandit/level-18.md) | Bypassing a `.bashrc` logout with `ssh host "cmd"` | ✅ |
-| [19 → 20](bandit/level-19.md) | | ⬜ |
+| [19 → 20](bandit/level-19.md) | Using a setuid binary to run commands as another user | ✅ |
 | [20 → 21](bandit/level-20.md) | | ⬜ |
 | [21 → 22](bandit/level-21.md) | | ⬜ |
 | [22 → 23](bandit/level-22.md) | | ⬜ |
