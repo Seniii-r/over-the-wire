@@ -1,0 +1,11 @@
+personal notes
+
+level 20 - the suconnect binary (setuid, owned by bandit21) connects to a port on
+localhost, reads whatever is sent, and if it matches the current password it sends
+back the next one. so i need to be BOTH sides at once:
+
+  - a listener that serves the bandit20 password
+  - suconnect dialling into that listener
+
+tried running the listener in the background with & and then suconnect in the same
+shell. took a few tries to get the nc flags right.

@@ -1,0 +1,378 @@
+bandit20@bandit:~$ ls
+suconnect
+bandit20@bandit:~$ head suconnect
+ELF�4l84
+         (444������� ��/�����$$�"  P�td�!44Q�tdR�td/GNU���'��=���2M_����/lib/ld-linux.so.2 "8��K���`z�� ,�Jy=��[C1�V�Qr`_IO_stdin_usedfgetsputs__stack_chk_failexitgetaddrinfofopensocketstrlensendrecvatoi__libc_start_mainstderrfprintfstrchrfclosememsetconnectgai_strerrorfwrite�����iii��.so.6GLIBC_2.4GLIBC_2.1GLIBC_2.34GLIBC_2.0__gmon_start__�ii
+        �
+$�
+ (�
+048<@DHLPTS������/��������t�Ѓ[��5��%��%h������%������h������%
+                                                             h�����%h �����%h(�����%h0�����%h8�p����% h@�`����%$hH�P����%(hP�@����%,hX�0����%0h`� ����%4hh�����%8hp�����%<hx������%@h�������%Dh�������%Hh�������%Lh������%Ph������%Th�����1�^����PTR���T.jjQV������P�����$��gf�f�f�f�f�f�f��f�f�f�f�f�f�f���$�f�f�f�f�f�f��`=`t$���t���h`�Ѓ��Ð.��&Í�&.��&�`-`���������t ���tU���Ph`�҃��Ít&Í�&���=du���h����d�Í�&Í�&���U����E��Pj�u
+   �C�������� ������E�}�u��D���u��u�u
+                                     �l�������
+                                              �u��n������j
+�u
+  �������E�}�t�E���E
+                    �ÍL$����q�U��SQ���ȋP��t���e��U�1҃83��t�����Ph
+���������
+         h$� �������
+                    j�#�����t��������
+                                     P������������������x
+                                                         ��������~␦��
+                                                                     h���������
+                                                                               j�������j j������P������ǅ����ǅ����ǅ����ǅ������t��������|���R������RPh������������������t3��
+                                �������������`��PhR�m�������
+                                                            j�0�����|�����������������H
+                                                                                       ��������������@��QRP�y������������������t=�������P�������@��RP�������e��������u2��
+                               �������o��������������@�������������n�����������u!�`Pjjh��M�������
+                                                                                                 j�`���jjd������P�������������������������y␦��
+    h�������
+            j�������������������j
+������P�
+        �����������������t      ��������������Ph.�m�������jd��,���Ph8�������P������P�!�������ue��
+                                                                                                 hT�}�������
+                                                                                                            ������P�������Ã�jd�E�Ph|�Y�����jSP�������!�����jjh��������
+������'��
+         h�������jjh���������������
+                                   ���������������U�e+t�����e�Y[]�a��S�������)�[�rUsage: %s <portnumber>
+This program will connect to the given port on localhost using TCP. If it receives the correct password from the other side, the next password is transmitted back.ERROR: Invalid portnumberlocalhostgetaddrinfo: %s
+Could not connect
+ERROR: Can't read from socketRead: %s
+/home/bandit21/.prevpassPassword matches, sending next password/etc/bandit_pass/bandit21
+bandit20@bandit:~$ ./suconnect
+Usage: ./suconnect <portnumber>
+This program will connect to the given port on localhost using TCP. If it receives the correct password from the other side, the next password is transmitted back.
+bandit20@bandit:~$ ./suconnect 2220
+Read: SSH-2.0-OpenSSH_10.2p1
+ERROR: This doesn't match the current password!
+bandit20@bandit:~$ ./suconnect 22
+Read: SSH-2.0-OpenSSH_10.2p1
+ERROR: This doesn't match the current password!
+bandit20@bandit:~$ nmap localhost -T4
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-20 22:40 +0000
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00013s latency).
+Other addresses for localhost (not scanned): ::1
+Not shown: 993 closed tcp ports (conn-refused)
+PORT      STATE SERVICE
+22/tcp    open  ssh
+1111/tcp  open  lmsocialserver
+1840/tcp  open  netopia-vo2
+4321/tcp  open  rwhois
+8000/tcp  open  http-alt
+30000/tcp open  ndmps
+50001/tcp open  unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 0.06 seconds
+bandit20@bandit:~$ nmap -T4 localhost
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-20 22:41 +0000
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00011s latency).
+Other addresses for localhost (not scanned): ::1
+Not shown: 993 closed tcp ports (conn-refused)
+PORT      STATE SERVICE
+22/tcp    open  ssh
+1111/tcp  open  lmsocialserver
+1840/tcp  open  netopia-vo2
+4321/tcp  open  rwhois
+8000/tcp  open  http-alt
+30000/tcp open  ndmps
+50001/tcp open  unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 0.06 seconds
+bandit20@bandit:~$ ./suconnect 1111
+^C
+bandit20@bandit:~$ ./suconnect 1840
+^C
+bandit20@bandit:~$ ./suconnect 4321
+Read: 100 phrack search daemon, type help for more information
+ERROR: This doesn't match the current password!
+bandit20@bandit:~$ exit
+logout
+Connection to bandit.labs.overthewire.org closed.
+PS C:\Users\Seni\Documents\overthewire> ls
+
+
+    Directory: C:\Users\Seni\Documents\overthewire
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        2026-12-01   3:48 PM           2602 [REDACTED: unrelated personal file]
+-a----        2026-12-06   3:11 AM           2602 level17.key
+-a----        2026-11-29  11:02 PM             32 lvl10pass.txt
+-a----        2026-11-29  11:04 PM             32 lvl11pass.txt
+-a----        2026-11-29  11:29 PM             32 lvl12pass.txt
+-a----        2026-12-01  12:09 AM             32 lvl13pass.txt
+-a----        2026-12-02   4:38 PM             32 lvl15pass.txt
+-a----        2026-12-04   4:44 PM             32 lvl16pass.txt
+-a----        2026-12-17   7:37 PM             70 lvl18pass.txt
+-a----        2026-12-19   5:58 PM             70 lvl19pass.txt
+-a----        2026-12-19   6:11 PM             70 lvl20pass.txt
+-a----        2026-11-29   3:07 PM             32 lvl7pass.txt
+-a----        2026-11-29   3:45 PM             70 lvl8pass.txt
+-a----        2026-11-29   3:53 PM             70 lvl9pass.txt
+-a----        2026-11-26   1:46 PM            246 overthewireinfo.txt
+-a----        2026-12-01   3:48 PM           2602 [REDACTED: unrelated personal file]
+-a----        2026-12-01   3:48 PM           2602 sshkey.private
+
+
+PS C:\Users\Seni\Documents\overthewire> type .\lvl20pass.txt
+[REDACTED-pw20]
+PS C:\Users\Seni\Documents\overthewire> ssh -p 2220 bandit20@bandit.labs.overthewire.org
+                         _                     _ _ _
+                        | |__   __ _ _ __   __| (_) |_
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+
+
+                      This is an OverTheWire game server.
+            More information on http://www.overthewire.org/wargames
+
+backend: gibson-1
+bandit20@bandit.labs.overthewire.org's password:
+
+      ,----..            ,----,          .---.
+     /   /   \         ,/   .`|         /. ./|
+    /   .     :      ,`   .'  :     .--'.  ' ;
+   .   /   ;.  \   ;    ;     /    /__./ \ : |
+  .   ;   /  ` ; .'___,/    ,' .--'.  '   \' .
+  ;   |  ; \ ; | |    :     | /___/ \ |    ' '
+  |   :  | ; | ' ;    |.';  ; ;   \  \;      :
+  .   |  ' ' ' : `----'  |  |  \   ;  `      |
+  '   ;  \; /  |     '   :  ;   .   \    .\  ;
+   \   \  ',  /      |   |  '    \   \   ' \ |
+    ;   :    /       '   :  |     :   '  |--"
+     \   \ .'        ;   |.'       \   \ ;
+  www. `---` ver     '---' he       '---" ire.org
+
+
+Welcome to OverTheWire!
+
+If you find any problems, please report them to the #wargames channel on
+discord or IRC.
+
+--[ Playing the games ]--
+
+  This machine might hold several wargames.
+  If you are playing "somegame", then:
+
+    * USERNAMES are somegame0, somegame1, ...
+    * Most LEVELS are stored in /somegame/.
+    * PASSWORDS for each level are stored in /etc/somegame_pass/.
+
+  Write-access to homedirectories is disabled. It is advised to create a
+  working directory with a hard-to-guess name in /tmp/.  You can use the
+  command "mktemp -d" in order to generate a random and hard to guess
+  directory in /tmp/.  Read-access to both /tmp/ is disabled and to /proc
+  restricted so that users cannot snoop on eachother. Files and directories
+  with easily guessable or short names will be periodically deleted! The /tmp
+  directory is regularly wiped.
+  Please play nice:
+
+    * don't leave orphan processes running
+    * don't leave exploit-files laying around
+    * don't annoy other players
+    * don't post passwords or spoilers
+    * again, DONT POST SPOILERS!
+      This includes writeups of your solution on your blog or website!
+
+--[ Tips ]--
+
+  This machine has a 64bit processor and many security-features enabled
+  by default, although ASLR has been switched off.  The following
+  compiler flags might be interesting:
+
+    -m32                    compile for 32bit
+    -fno-stack-protector    disable ProPolice
+    -Wl,-z,norelro          disable relro
+
+  In addition, the execstack tool can be used to flag the stack as
+  executable on ELF binaries.
+
+  Finally, network-access is limited for most levels by a local
+  firewall.
+
+--[ Tools ]--
+
+ For your convenience we have installed a few useful tools which you can find
+ in the following locations:
+
+    * gef (https://github.com/hugsy/gef) in /opt/gef/
+    * pwndbg (https://github.com/pwndbg/pwndbg) in /opt/pwndbg/
+    * gdbinit (https://github.com/gdbinit/Gdbinit) in /opt/gdbinit/
+    * pwntools (https://github.com/Gallopsled/pwntools)
+    * radare2 (http://www.radare.org/)
+
+--[ More information ]--
+
+  For more information regarding individual wargames, visit
+  http://www.overthewire.org/wargames/
+
+  For support, questions or comments, contact us on discord or IRC.
+
+  Enjoy your stay!
+
+bandit20@bandit:~$ echo "[REDACTED-pw20]" | nc
+nc                ncat              nc.openbsd        ncurses6-config   ncursesw6-config
+bandit20@bandit:~$ echo "[REDACTED-pw20]" | nc
+nc                ncat              nc.openbsd        ncurses6-config   ncursesw6-config
+bandit20@bandit:~$ echo "[REDACTED-pw20]" | nc -l localhost -p 61773 &
+[1] 34
+usage: nc [-46CDdFhklNnrStUuvZz] [-I length] [-i interval] [-M ttl]
+          [-m minttl] [-O length] [-P proxy_username] [-p source_port]
+          [-q seconds] [-s sourceaddr] [-T keyword] [-V rtable] [-W recvlimit]
+          [-w timeout] [-X proxy_protocol] [-x proxy_address[:port]]
+          [destination] [port]
+[1]+  Exit 1                     echo "[REDACTED-pw20]" | nc -l localhost -p 61773
+bandit20@bandit:~$ echo "[REDACTED-pw20]" | nc -l localhost -p 61337 &
+[1] 39
+usage: nc [-46CDdFhklNnrStUuvZz] [-I length] [-i interval] [-M ttl]
+          [-m minttl] [-O length] [-P proxy_username] [-p source_port]
+          [-q seconds] [-s sourceaddr] [-T keyword] [-V rtable] [-W recvlimit]
+          [-w timeout] [-X proxy_protocol] [-x proxy_address[:port]]
+          [destination] [port]
+[1]+  Exit 1                     echo "[REDACTED-pw20]" | nc -l localhost -p 61337
+bandit20@bandit:~$ echo "[REDACTED-pw20]" | nc -l localhost -p 61337 &
+[1] 44
+usage: nc [-46CDdFhklNnrStUuvZz] [-I length] [-i interval] [-M ttl]
+          [-m minttl] [-O length] [-P proxy_username] [-p source_port]
+          [-q seconds] [-s sourceaddr] [-T keyword] [-V rtable] [-W recvlimit]
+          [-w timeout] [-X proxy_protocol] [-x proxy_address[:port]]
+          [destination] [port]
+[1]+  Exit 1                     echo "[REDACTED-pw20]" | nc -l localhost -p 61337
+bandit20@bandit:~$ ps aux
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0  18008  3296 ?        S    22:51   0:00 sshd-session: bandit20 [priv]
+bandit20       2  0.1  0.1  18264  7716 ?        S    22:51   0:00 sshd-session: bandit20@pts/0
+bandit20       3  0.0  0.1   9280  6044 pts/0    Ss   22:51   0:00 -bash
+bandit20      48  0.0  0.1   9516  4240 pts/0    R+   22:53   0:00 ps aux
+bandit20@bandit:~$  s
+Display all 288 possibilities? (y or n)
+bandit20@bandit:~$ ./suconnect 61337
+Could not connect
+bandit20@bandit:~$ ./suconnect 61773
+Could not connect
+bandit20@bandit:~$ echo "[REDACTED-pw20]" | nc localhost -p 61337 &
+[1] 61
+usage: nc [-46CDdFhklNnrStUuvZz] [-I length] [-i interval] [-M ttl]
+          [-m minttl] [-O length] [-P proxy_username] [-p source_port]
+          [-q seconds] [-s sourceaddr] [-T keyword] [-V rtable] [-W recvlimit]
+          [-w timeout] [-X proxy_protocol] [-x proxy_address[:port]]
+          [destination] [port]
+[1]+  Exit 1                     echo "[REDACTED-pw20]" | nc localhost -p 61337
+bandit20@bandit:~$ echo "[REDACTED-test-string]" | nc -lp 1234 &
+[1] 66
+bandit20@bandit:~$ ./suconnect 1234
+Read: [REDACTED-test-string]
+ERROR: This doesn't match the current password!
+FAIL!
+[1]+  Done                       echo "[REDACTED-test-string]" | nc -lp 1234
+bandit20@bandit:~$ echo "[REDACTED-pw20]" | nc -lp 1234 &
+[1] 75
+bandit20@bandit:~$ ./suconnect 1234
+Read: [REDACTED-pw20]
+Password matches, sending next password
+[REDACTED-pw21]
+[1]+  Done                       echo "[REDACTED-pw20]" | nc -lp 1234
+bandit20@bandit:~$ exit
+logout
+Connection to bandit.labs.overthewire.org closed.
+PS C:\Users\Seni\Documents\overthewire> echo "[REDACTED-pw21]" > .\lvl21pass.txt
+PS C:\Users\Seni\Documents\overthewire> ssh -p 2220 bandit21@bandit.labs.overthewire.org
+                         _                     _ _ _
+                        | |__   __ _ _ __   __| (_) |_
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+
+
+                      This is an OverTheWire game server.
+            More information on http://www.overthewire.org/wargames
+
+backend: gibson-1
+bandit21@bandit.labs.overthewire.org's password:
+
+      ,----..            ,----,          .---.
+     /   /   \         ,/   .`|         /. ./|
+    /   .     :      ,`   .'  :     .--'.  ' ;
+   .   /   ;.  \   ;    ;     /    /__./ \ : |
+  .   ;   /  ` ; .'___,/    ,' .--'.  '   \' .
+  ;   |  ; \ ; | |    :     | /___/ \ |    ' '
+  |   :  | ; | ' ;    |.';  ; ;   \  \;      :
+  .   |  ' ' ' : `----'  |  |  \   ;  `      |
+  '   ;  \; /  |     '   :  ;   .   \    .\  ;
+   \   \  ',  /      |   |  '    \   \   ' \ |
+    ;   :    /       '   :  |     :   '  |--"
+     \   \ .'        ;   |.'       \   \ ;
+  www. `---` ver     '---' he       '---" ire.org
+
+
+Welcome to OverTheWire!
+
+If you find any problems, please report them to the #wargames channel on
+discord or IRC.
+
+--[ Playing the games ]--
+
+  This machine might hold several wargames.
+  If you are playing "somegame", then:
+
+    * USERNAMES are somegame0, somegame1, ...
+    * Most LEVELS are stored in /somegame/.
+    * PASSWORDS for each level are stored in /etc/somegame_pass/.
+
+  Write-access to homedirectories is disabled. It is advised to create a
+  working directory with a hard-to-guess name in /tmp/.  You can use the
+  command "mktemp -d" in order to generate a random and hard to guess
+  directory in /tmp/.  Read-access to both /tmp/ is disabled and to /proc
+  restricted so that users cannot snoop on eachother. Files and directories
+  with easily guessable or short names will be periodically deleted! The /tmp
+  directory is regularly wiped.
+  Please play nice:
+
+    * don't leave orphan processes running
+    * don't leave exploit-files laying around
+    * don't annoy other players
+    * don't post passwords or spoilers
+    * again, DONT POST SPOILERS!
+      This includes writeups of your solution on your blog or website!
+
+--[ Tips ]--
+
+  This machine has a 64bit processor and many security-features enabled
+  by default, although ASLR has been switched off.  The following
+  compiler flags might be interesting:
+
+    -m32                    compile for 32bit
+    -fno-stack-protector    disable ProPolice
+    -Wl,-z,norelro          disable relro
+
+  In addition, the execstack tool can be used to flag the stack as
+  executable on ELF binaries.
+
+  Finally, network-access is limited for most levels by a local
+  firewall.
+
+--[ Tools ]--
+
+ For your convenience we have installed a few useful tools which you can find
+ in the following locations:
+
+    * gef (https://github.com/hugsy/gef) in /opt/gef/
+    * pwndbg (https://github.com/pwndbg/pwndbg) in /opt/pwndbg/
+    * gdbinit (https://github.com/gdbinit/Gdbinit) in /opt/gdbinit/
+    * pwntools (https://github.com/Gallopsled/pwntools)
+    * radare2 (http://www.radare.org/)
+
+--[ More information ]--
+
+  For more information regarding individual wargames, visit
+  http://www.overthewire.org/wargames/
+
+  For support, questions or comments, contact us on discord or IRC.
+
+  Enjoy your stay!
+
+bandit21@bandit:~$

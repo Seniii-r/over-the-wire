@@ -27,7 +27,7 @@ My notes and walkthroughs for the [OverTheWire](https://overthewire.org/wargames
 | [17 → 18](bandit/level-17.md) | Finding the changed line with `diff` | ✅ |
 | [18 → 19](bandit/level-18.md) | Bypassing a `.bashrc` logout with `ssh host "cmd"` | ✅ |
 | [19 → 20](bandit/level-19.md) | Using a setuid binary to run commands as another user | ✅ |
-| [20 → 21](bandit/level-20.md) | | ⬜ |
+| [20 → 21](bandit/level-20.md) | Client/server with `suconnect` + `nc` listener | ✅ |
 | [21 → 22](bandit/level-21.md) | | ⬜ |
 | [22 → 23](bandit/level-22.md) | | ⬜ |
 | [23 → 24](bandit/level-23.md) | | ⬜ |
